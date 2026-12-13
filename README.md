@@ -325,7 +325,7 @@ a small credit towards new prototypes, at no cost to you.
 
 PicoD64 is a hobby project, provided as is, without warranty of any kind. Building it and using
 it are at your own risk. The author accepts no responsibility for damage to your C64, your
-drives or other hardware, for lost or corrupted disk images or data, or for any other loss.
+drives or other hardware, for lost or corrupted disk images or data, for personal injury, or for any other loss.
 
 - **Switch the C64 and other drives off** before connecting or disconnecting the serial (IEC)
   cable.

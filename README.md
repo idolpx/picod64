@@ -11,8 +11,10 @@
 
 </div>
 
-PicoD64 replaces a Commodore 1541 disk drive, using a Raspberry Pi Pico 2. It doesn't imitate
-the drive's behaviour from the outside: it **emulates the 1541's electronics**. The drive's 6502,
+**PicoD64 is a Commodore 64 disk drive emulator you can build: it replaces a 1541, using a Raspberry Pi Pico 2.
+Website: [picod64.github.io](https://picod64.github.io/)**
+
+It doesn't imitate the drive's behaviour from the outside: it **emulates the 1541's electronics**. The drive's 6502,
 its two 6522 VIAs and the GCR data path to the head are emulated cycle by cycle, in lockstep at
 1 MHz, and they run the 1541's own DOS ROM, which you supply. Disk images come from a microSD
 card, and it plugs into the C64's serial (IEC) port like a drive. Because the DOS and any drive
